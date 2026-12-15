@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Store Management</title>
+</head>
+<body>
+
+    <h1>Store Management System</h1>
+
+    <h3>Add Item</h3>
+
+    <input type="hidden" id="itemId">
+
+    <input type="text" id="name" placeholder="Item Name">
+    <input type="number" id="cost" placeholder="Cost">
+    <input type="number" id="quantity" placeholder="Quantity">
+
+    <button onclick="saveItem()">Save Item</button>
+
+    <h3>Store Items</h3>
+
+    <button onclick="getItems()"></button>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Item Name</th>
+                <th>Cost</th>
+                <th>Quantity</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="itemList"></tbody>
+    </table>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
